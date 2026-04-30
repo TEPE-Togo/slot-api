@@ -2,7 +2,7 @@
 
 > **Poste visé :** Stagiaire Développeur Backend  
 > **Stack attendue :** FastAPI · PostgreSQL · Redis · Docker  
-> **Soumission :** Fork ce repo → développe → envoie le lien de ton repo à [recrutement@karaba.africa]
+> **Soumission :** Fork ce repo → développe → envoie le lien de ton repo à [careers@karaba.africa]
 
 ---
 
@@ -155,7 +155,7 @@ slotapi/
 2. Développe sur ta propre branche ou directement sur `main`
 3. Assure-toi que `docker compose up` démarre tout sans erreur
 4. Inclus dans ton README : les endpoints disponibles + comment tester avec curl ou Postman
-5. Envoie le lien de ton repo GitHub à **recrutement@karaba.africa** avec en objet : `[STAGE BACKEND] Ton Nom`
+5. Envoie le lien de ton repo GitHub à **careers@karaba.africa** avec en objet : `[STAGE BACKEND] Ton Nom`
 
 > ⚠️ Un repo sans Docker Compose fonctionnel ou sans documentation des endpoints sera automatiquement écarté.
 
